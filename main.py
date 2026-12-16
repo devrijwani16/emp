@@ -20,3 +20,8 @@ app.include_router(employeeRouter)
 def home():
     return RedirectResponse(url="/docs")
 
+
+# git branch
+# git checkout -b feature
+# git push -u origin feature
+
